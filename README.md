@@ -10,7 +10,7 @@
 
 | 项目 | 我做的事与可看的成果 |
 | --- | --- |
-| **Steven 校园行政 AI 助手** | 主创。面向香港某中学，把扫描识别、标书校对、采购比价和库存盘点接到同一套审批流程。用 AI Agent 辅助开发，通过人工联调、异常用例和版本化导出完成验收。 [1 分钟录屏](https://b30179.github.io/mzx-steven-admin/walkthrough/) · [在线操作](https://b30179.github.io/mzx-steven-admin/#demo) · [开发与验收](https://github.com/b30179/mzx-steven-admin#验收与源码) |
+| **Steven 校园行政 AI 助手** | 主创。面向香港某中学，把扫描识别、标书校对、采购比价和库存盘点接到同一套审批流程。用 AI Agent 辅助开发，通过人工联调、异常用例和版本化导出完成验收。 [1 分钟录屏](https://b30179.github.io/mzx-steven-admin/walkthrough/) · [在线操作](https://b30179.github.io/mzx-steven-admin/#demo) · [Windows 下载](https://github.com/b30179/mzx-steven-admin/releases/tag/v1.1.0) · [开发与验收](https://github.com/b30179/mzx-steven-admin#验收与源码) |
 | **多 Agent 合同合规审查** | 本科毕业设计。用 LangGraph 编排条款抽取、规则校验和报告生成，以可定位的原文和候选法条支持人工复核。 [四步审查案例](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/sample-contract-review.md) · [技术架构](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/architecture.md) · [评测复现](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/evaluation-evidence.md) |
 | **SteamSense 游戏智能雷达** | 将自然语言偏好转成候选搜索、排序和推荐理由。在线演示使用固定样例，可以直接体验偏好解析、单游戏分析和双游戏对比。 [看推荐样例](https://b30179.github.io/steam-sense/#recommend) · [直接比较两款游戏](https://b30179.github.io/steam-sense/#compare) · [源码](https://github.com/b30179/steam-sense) |
 
