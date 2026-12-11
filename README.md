@@ -4,18 +4,27 @@
 
 [联系邮箱](mailto:2394252752@qq.com)
 
-我关注从业务需求到可验证交付的全过程。做 AI 应用时，我会先和需求方确定操作流程与验收标准，再把 OCR、检索和大模型接进系统，用测试、现场演示和交付文档核对它在实际流程里的表现。
+## 重点项目
 
-## 代表项目
+### [Steven 校园行政 AI 助手](https://github.com/b30179/mzx-steven-admin)
 
-| 项目 | 我做的事与可看的成果 |
-| --- | --- |
-| **Steven 校园行政 AI 助手** | 主创。面向香港某中学，把扫描识别、标书校对、采购比价和库存盘点接到同一套审批流程。用 AI Agent 辅助开发，通过人工联调、异常用例和版本化导出完成验收。 [Windows 完整演示（中文旁白）](https://b30179.github.io/mzx-steven-admin/windows-demo/) · [在线操作](https://b30179.github.io/mzx-steven-admin/#demo) · [Windows 下载](https://github.com/b30179/mzx-steven-admin/releases/tag/v1.1.0) · [开发与验收](https://github.com/b30179/mzx-steven-admin#验收与源码) |
-| **多 Agent 合同合规审查** | 本科毕业设计。用 LangGraph 编排条款抽取、规则校验和报告生成，以可定位的原文和候选法条支持人工复核。 [完整中文演示](https://b30179.github.io/contract-compliance-review/) · [四步审查案例](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/sample-contract-review.md) · [技术架构](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/architecture.md) · [评测复现](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/evaluation-evidence.md) |
-| **SteamSense 游戏智能雷达** | 将自然语言偏好转成候选搜索、排序和推荐理由。在线演示使用固定样例，可以直接体验偏好解析、单游戏分析和双游戏对比。 [看推荐样例](https://b30179.github.io/steam-sense/#recommend) · [直接比较两款游戏](https://b30179.github.io/steam-sense/#compare) · [源码](https://github.com/b30179/steam-sense) |
+某中学的报价、标书和盘点资料散在扫描件、Word 和 Excel 里。Steven 把录入、人工确认、独立审批和文件归档接到同一工作台，行政人员可以按事项找回当时审批和导出的版本。
+
+我负责梳理业务规则、推进三模块开发和验收。独立 Windows runner 用发布的同一份 ZIP 验证了标书、采购和库存的审批、双版本导出和重启回查。
+
+[**看中文录屏**](https://b30179.github.io/mzx-steven-admin/windows-demo/) · [**看 Windows 验收证据**](https://github.com/b30179/mzx-steven-admin/blob/main/docs/showcase/windows-portable-validation.md) · [下载 Windows 版](https://github.com/b30179/mzx-steven-admin/releases/tag/v1.1.0) · [报价字段实测](https://github.com/b30179/mzx-steven-admin/blob/main/docs/showcase/quote-field-evaluation.md)
+
+### [多 Agent 合同合规审查](https://github.com/b30179/contract-compliance-review)
+
+长合同的初审难在定位原句、核对候选依据，以及确认修订有没有处理原来的问题。系统用 LangGraph 串起条款抽取、场景路由、规则检查与报告生成，复核人员可以从报告回到原文，再登记意见、比较修订和跟进履约。
+
+这是我的本科毕业设计。我负责确定功能范围、拆解开发任务和定义验收。证据包含冻结规则样本、45 项原文定位与引用回归，以及法规索引切换的隔离实测。
+
+[**看中文录屏**](https://b30179.github.io/contract-compliance-review/) · [**看评测与复现**](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/evaluation-evidence.md) · [索引切换验收](https://github.com/b30179/contract-compliance-review/blob/main/docs/reports/W103_report.md) · [四步审查案例](https://github.com/b30179/contract-compliance-review/blob/main/docs/showcase/sample-contract-review.md)
 
 ## 其他实践
 
+- **SteamSense 游戏智能雷达**。将自然语言偏好转成候选搜索、排序和推荐理由。固定样例可体验偏好解析、单游戏分析和双游戏对比。 [看推荐样例](https://b30179.github.io/steam-sense/#recommend) · [比较两款游戏](https://b30179.github.io/steam-sense/#compare) · [源码](https://github.com/b30179/steam-sense)
 - **全域旅游规划助手**。用工具调用把天气、地点与知识库结果接进多轮对话。两轮样例展示如何只修改指定日期，并在页面回查工具输出。 [广州两日游演示](https://github.com/b30179/All-Area-Tourism-Planning-Assistant#两轮演示)
 - **敏感信息抽取**。负责需求拆解、技术选型和架构把关，采用规则引擎与 OCR 后处理，项目获 2026 年广东省大学生计算机设计大赛相关赛道省三等奖。
 - **AI 辅助研发**。使用 Codex、Claude Code 和 MCP 支持任务拆解、编码与复核。实现过 Node.js / stdio 只读 MCP 工具，用于在隔离工作区核对代码。
